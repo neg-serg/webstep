@@ -784,7 +784,9 @@ def shot(args: argparse.Namespace) -> int:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Local GUI agent loop (plan/act/verify)")
+    ap = argparse.ArgumentParser(
+        prog="webstep", description="Local GUI agent loop (plan/act/verify)"
+    )
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     runp = sub.add_parser("run", help="run the loop towards a goal")
